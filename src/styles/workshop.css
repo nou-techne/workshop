@@ -1,0 +1,40 @@
+/**
+ * Workshop — standalone base styles.
+ * Dark mode by default. Override CSS custom properties to theme.
+ */
+
+:root {
+  --ws-primary: #c4956a;
+  --ws-primary-hover: #d4a57a;
+  --ws-primary-muted: rgba(196,149,106,0.15);
+  --ws-bg: #0a0a0f;
+  --ws-surface: #141420;
+  --ws-surface-hover: #1c1c2e;
+  --ws-surface-active: #252538;
+  --ws-overlay: rgba(10,10,15,0.85);
+  --ws-border: #2a2a3e;
+  --ws-border-hover: #3a3a4e;
+  --ws-text: #e8e8f0;
+  --ws-text-secondary: #a0a0b8;
+  --ws-text-muted: #6a6a82;
+  --ws-text-placeholder: #4a4a62;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, sans-serif;
+  background: var(--ws-bg);
+  color: var(--ws-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: #8bbfff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--ws-border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ws-border-hover); }
